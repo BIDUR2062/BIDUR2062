@@ -1,78 +1,155 @@
-# 👋 Hi, I'm Bidur Khanal
+# Hi there, I'm Bidur Khanal 👋
 
-### BSc CSIT Student · Aspiring AI/ML & Backend Developer
+### Python Developer | AI/ML Enthusiast | Data Analyst
 
-I'm a Computer Science and Information Technology student based in Kathmandu, Nepal, currently building my skills in Python, data science, and backend development. I enjoy turning ideas into working code and I'm actively looking for internship and entry-level opportunities.
+I'm a BSc CSIT student from Kathmandu, Nepal, passionate about building practical software solutions using Python, backend technologies, and data-driven approaches.
 
----
-
-## 🚀 About Me
+I enjoy learning how things work, solving real-world problems through code, and turning ideas into functional applications. I'm currently strengthening my skills in backend development, data analytics, and machine learning.
 
 - 🎓 BSc CSIT Student
-- 🐍 Learning Python for backend and data-driven applications
-- 📊 Practicing data analysis and visualization with Pandas, NumPy, and Jupyter Notebook
-- 🤖 Exploring the fundamentals of Machine Learning and AI
-- 🌱 Currently strengthening: Data Structures & Algorithms, Databases, and ML basics
-- 🔍 Open to internships, entry-level roles, and collaborative projects
+- 🐍 Focused on Python and Backend Development
+- 🤖 Exploring Artificial Intelligence and Machine Learning
+- 📊 Interested in Data Analytics and Visualization
+- 💻 Building practical projects and learning through implementation
+- 🔍 Open to internships, entry-level opportunities, and collaboration
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Skills
 
-**Languages**
+**Programming Languages**
 
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-**Data & ML**
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+\
 
-**Tools**
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+**Backend & Web Development**
 
----
 
-## 📈 GitHub Stats
 
-<p align="left">
-  <img src="https://github.com/BIDUR2062/BIDUR2062/raw/main/profile/streak.svg" alt="GitHub Streak" />
-</p>
-<p align="left">
-  <img src="https://github.com/BIDUR2062/BIDUR2062/raw/main/profile/top-langs.svg" alt="Top Languages" />
-</p>
+
+
+\
+
+
+**Data Science & Machine Learning**
+
+
+
+
+\
+
+
+**Databases & Tools**
+
+
+
+\
+
 
 ---
 
-## 🎓 Education
+## 🚀 Featured Projects
+
+### 1. Business Analytics Dashboard
+
+A full-stack business intelligence application for analyzing business performance and visualizing important metrics.
+
+- React.js frontend with interactive charts.
+- FastAPI backend.
+- Microsoft SQL Server database.
+- Revenue analytics, customer statistics, and date filtering.
+
+**Technologies:** Python, FastAPI, React, SQL Server, Recharts.
+
+### 2. Breast Cancer Prediction
+
+A machine learning application that predicts breast cancer outcomes using classification techniques.
+
+- Logistic Regression model.
+- Data preprocessing and model evaluation.
+- Interactive Streamlit interface.
+- Achieved 96% test accuracy on the selected dataset.
+
+**Technologies:** Python, Pandas, NumPy, Scikit-learn, Streamlit.
+
+### 3. Online Complaint & Grievance Management System
+
+A web-based system designed to manage complaints and streamline the grievance-handling process.
+
+- Role-based admin and user functionality.
+- Complaint management.
+- Database integration.
+- Responsive interface.
+
+**Technologies:** PHP, HTML, CSS, JavaScript, SQL Server.
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=BIDUR2062&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=BIDUR2062\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=BIDUR2062&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=BIDUR2062\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+\<p align="center">   \<img width="70%" src="[https://github-readme-streak-stats.herokuapp.com/?user=BIDUR2062&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=BIDUR2062\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+---
+
+## 🎓 Education & Learning
 
 **Bachelor of Science in Computer Science and Information Technology (BSc CSIT)**
 
-Coursework includes:
-- Artificial Intelligence & Machine Learning
+Currently developing a strong foundation in:
+
+- Data Structures and Algorithms
 - Database Management Systems
-- Operating Systems
-- Computer Networks
 - Software Engineering
+- Artificial Intelligence and Machine Learning
+- Computer Networks and Operating Systems
+
+**Training & Certifications**
+
+- Data Science & Machine Learning with Generative AI – Broadway Infosys
+- Python Developer Certification – freeCodeCamp
+- OpenAI AI Foundation Course
 
 ---
 
-## 📫 Connect With Me
+## 🎯 Current Focus
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bidur-khanal-a71810209/)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/myself_bidur/)
-[![Facebook](https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/bidurkhanal10)
+- Building backend applications with Python and FastAPI.
+- Improving problem-solving skills through Data Structures and Algorithms.
+- Developing practical machine learning projects.
+- Learning data analysis and visualization techniques.
+- Building and deploying real-world applications.
 
 ---
 
-⭐ **Thanks for stopping by — feel free to explore my repos, and reach out if you'd like to collaborate!**
+## 🤝 Let's Connect
+
+I'm always interested in connecting with developers, learning from experienced professionals, and collaborating on interesting projects.
+
+\<p align="left">
+&#x20; \<a href="[https://www.khanalbidur.com.np](https://www.khanalbidur.com.np)">
+&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Visit_My_Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit_My_Website-0A66C2?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/bidur-khanal-a71810209/](https://www.linkedin.com/in/bidur-khanal-a71810209/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:bidurkhanal111\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.instagram.com/myself_bidur/](https://www.instagram.com/myself_bidur/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />
+&#x20; \</a>
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \<i>"Consistency, curiosity, and continuous learning turn ideas into reality."\</i>
+\</p>
+
+\<p align="center">
+&#x20; ⭐ Thanks for visiting my profile! Feel free to explore my repositories.
+\</p>
